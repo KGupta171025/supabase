@@ -3,8 +3,8 @@
   "type": "module",
   "version": "0.0.1",
   "scripts": {
-    "dev": "astro dev --port 3008",
-    "build": "maybe-turbo astro build",
+    "dev": "node init && astro dev --port 3008",
+    "build": "node init && maybe-turbo astro build",
     "fetch:federated-content": "tsx ./scripts/federated-content/fetch-federated-content.ts",
     "generate:markdown": "maybe-turbo tsx ./scripts/generate-markdown.ts",
     "search:ingest": "maybe-turbo tsx ./scripts/search/ingest.ts",
