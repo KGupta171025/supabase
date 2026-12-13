@@ -84,14 +84,9 @@ next-env.d.ts
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 # excempt the apps/www .env
 !apps/www/.env
 .env.tmp
-.env.test
-.env.local
-.env.staging
-.env.production
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -114,7 +109,6 @@ next-env.d.ts
 # DynamoDB Local files
 .dynamodb/
 
-.vscode/*
 !.vscode/content-listing.code-snippets
 .idea
 .vercel
@@ -171,3 +165,4 @@ examples/**/pnpm-lock.yaml
 
 # local-only lockfile for the mcp-server registry block
 apps/ui-library/registry/default/blocks/mcp-server/supabase/functions/mcp-server/deno.lock
+config.bat

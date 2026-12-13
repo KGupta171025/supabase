@@ -3,7 +3,7 @@
   "main": "./src/icons/index.ts",
   "scripts": {
     "preinstall": "npx only-allow pnpm",
-    "build:icons": "node ./scripts/validateIcons.mjs && build-icons --templateSrc=./scripts/exportTemplate.mjs --renderUniqueKey --iconFileExtension=.ts --exportFileName=index.ts",
+    "build:icons": "node init && node ./scripts/validateIcons.mjs && build-icons --templateSrc=./scripts/exportTemplate.mjs --renderUniqueKey --iconFileExtension=.ts --exportFileName=index.ts",
     "test": "node --test ./scripts/validateIcons.test.mjs",
     "typecheck": "tsc --noEmit",
     "validate:icons": "node ./scripts/validateIcons.mjs",
